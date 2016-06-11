@@ -1,1 +1,1 @@
-Welcome to the fniaouw wiki!
+WelCome:Welcome to the fniaouw wiki!
